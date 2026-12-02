@@ -3,7 +3,7 @@
 <img src="https://file.garden/Z4_uMXj5okOfzfmz/eitoaoek" width="193" height="115" alt="Description"><br>
 <table width=“XXX” height=“200”><tr><td>
 reau <i>or</i> toi <img src="https://file.garden/Z4_uMXj5okOfzfmz/IMG-3640" width="15" height="15" alt="Description"> <b>20</b>病 anyprns<br> 
- <a href="https://eito.atabook.org">atabook</a>  ৴ <img src="https://64.media.tumblr.com/050437fd8e57681bee84cdffc1b656eb/fef3b4daa346fecc-57/s75x75_c1/2cfe89a0009cc468898fa7c8fb1d8fbb5aabe157.gifv" width="35" height="15" alt="Description"> <a href="https://filmed.straw.page/">strawpage</a>
+ <a href="https://eito.atabook.org">atabook</a>  ৴ <img src="https://64.media.tumblr.com/050437fd8e57681bee84cdffc1b656eb/fef3b4daa346fecc-57/s75x75_c1/2cfe89a0009cc468898fa7c8fb1d8fbb5aabe157.gifv" width="35" height="15" alt="Description"> <a href="https://anaxa.straw.page/">strawpage</a>
   </td></tr></table>
   <details>
   <summary> ᐟ <img src="https://64.media.tumblr.com/f912a71da8e195f21384a06d6ef061c8/bb56d6f435464754-57/s250x400/253da7ab88b314f01fbf14af8e48aa6f236dfd81.gifv" width="20" height="20" alt="Description"> ♩ <ins>more</ins>
