@@ -15,9 +15,9 @@ reau <i>or</i> toi <img src="https://file.garden/Z4_uMXj5okOfzfmz/IMG-3640" widt
  </p>
    <table width=“XXX” height=“200”><tr><td>
      <p align="center">
-my doctorowner → <a href="https://github.com/embalmcinth">vik</a>. 🤍 They Keep me in check with their weekly lobotomy experiment on Me.<br>
+my doctorowner → <a href="https://github.com/embalmcinth">vik</a>. 🤍 They Keep<br> me in check with their weekly<br> lobotomy experiment on Me.<br>
        <img src="https://64.media.tumblr.com/cef1512f95c237e31d4f102054574126/49142d90a6ef8efb-08/s640x960/ef11e17bb61f144fcb4e86d5a2d9efa7c0f155b9.gifv" width="190" height="10" alt="Description"><br>
-I Currently love <a href="https://hundred-line.com/en/character/?p=eito">①</a> <a href="https://hundred-line.com/en/character/?p=takumi">❷</a> <a href="https://vndb.org/c6611">③</a> <a href="https://vndb.org/c6610">❹</a> dearly.  If I start speaking like <a href="https://vndb.org/c6611">HIM</a> feel free to start Hitting Me. it's Bad.
+I Currently love <a href="https://hundred-line.com/en/character/?p=eito">①</a> <a href="https://hundred-line.com/en/character/?p=takumi">❷</a> <a href="https://vndb.org/c6611">③</a> <a href="https://vndb.org/c6610">❹</a> dearly. If I<br> start speaking like <a href="https://vndb.org/c6611">HIM</a>, feel free to start<br> Hitting Me. it's Bad.
      </td></tr></table>
     </details>
 </p>
