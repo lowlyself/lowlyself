@@ -8,9 +8,9 @@
 </td>
 <td style="vertical-align: top;">
   <div class="message">
-   <code><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=12&duration=1550&pause=1100&color=B4B4B4&background=80151C00&width=57&height=18&lines=sign+ata" alt="Typing SVG" /></a></code> <b>20</b>病 <sub>anyprns</sub><br> 
+   <code><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=12&duration=1550&pause=1100&color=B4B4B4&background=80151C00&width=57&height=18&lines=sign+ata" alt="Typing SVG" /></a></code> <b>20</b><sup>病</sup> <sub>anyprns</sub><br> 
  <a href="https://eito.atabook.org"><sub>新</sub>book</a> ৴<img src="https://file.garden/Z4_uMXj5okOfzfmz/blackbows" width="20" height="20" alt="Description"> <a href="https://anaxa.straw.page/">straw<sub>page</sub></a><br>
-#<a href="https://vndb.org/c6611"><sub>ME</sub></a> <img src="https://file.garden/Z4_uMXj5okOfzfmz/anglgirl" width="20" height="20" alt="Description"> <code>love</code> → <sub><a href="https://hundred-line.com/en/character/?p=eito">①</a> <a href="https://hundred-line.com/en/character/?p=takumi">❷</a></sub><br>  
+#<a href="https://vndb.org/c6611">me</a> <img src="https://file.garden/Z4_uMXj5okOfzfmz/anglgirl" width="20" height="20" alt="Description"> <code>love</code> → <sub><a href="https://hundred-line.com/en/character/?p=eito">①</a> <a href="https://hundred-line.com/en/character/?p=takumi">❷</a></sub><br>  
   </div>
 </td>
 </tr>
